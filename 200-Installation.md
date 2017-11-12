@@ -1,3 +1,6 @@
+General installation instructions
+-------
+
 * Clone locally the code repository
 * Install common dependencies
   * gfortran
