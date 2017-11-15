@@ -6,4 +6,4 @@ To use Sattools the following hardware is generally required:
 
 *Note 1: There are many fake EasyCap available, which do not always work well with the software. Working EasyCaps are the Renkforce EasyCap USB 2.0 Video Grabber BR116 and ??*
  
-*Note 2: Hardware #2 is not strictly necessary but if you don't wish to fix your camera it must always be moved manually to the next position. Since there is then no feedback from the mount on the correct position this must also be entered manually during the analysis. A good amount of satellite tracks can be captured each week with a fixed camera.*
+*Note 2: Hardware #2 is not strictly necessary but if you don't wish to fix your camera it must always be moved manually to the next position. Since there is then no feedback from the mount on the correct position this must also be entered manually during the analysis. A good amount of satellite tracks can be captured each week with a fixed camera always pointing at the same part of the sky.*
